@@ -1,0 +1,123 @@
+WORKORA TASK KIT
+Game Development - Task 7 of 7: Local Leaderboard & SFX
+============================================================================
+
+WHAT THIS TASK IS ABOUT
+-----------------------
+You will finish the platformer from Task 6 as Coin Run: coins to collect,
+spikes and three hearts, sounds for jumping, coins, getting hurt, winning
+and game over made with the Web Audio API, and a table of the 5 best scores
+with names, kept in the browser with localStorage and shown on a panel over
+the game. Then you publish it.
+
+IN THIS KIT
+-----------
+- START-HERE.txt
+    This guide. Read it first.
+- 7-coin-run-guide.pdf
+    What you will build, coins, spikes and hearts, the score of a run, sound
+    made by the browser (oscillators, gain and the audio clock), why sound
+    waits for a key press, a sound manager, the top 5 table and how it is
+    kept, reading saved data you cannot trust, names from players, the score
+    panel, step-by-step help for every TODO, testing, publishing and the
+    README.
+- starter/
+    The game to build on: scores.js (the score and the top 5 table: TODOs 1
+    to 5), audio.js (the sounds: TODOs 6 and 7), main.js (the game, with
+    TODO 8, the table on the score panel), physics.js and level.js
+    (finished, from Leap Lab), draw.js, index.html and style.css (done),
+    check.mjs (tests scores.js and audio.js: node check.mjs), serve.mjs
+    (node serve.mjs) and README.md (fill it in for GitHub).
+
+HOW TO WORK THROUGH IT
+----------------------
+1.  Read 7-coin-run-guide.pdf up to "Get the starter running".
+2.  Start the starter with node serve.mjs and play: the game works, but has
+    no sound or scores yet. Run node check.mjs: 3 of the 26 checks pass at
+    the start.
+3.  In scores.js, write scoreFor, cleanName, addScore, qualifies and
+    loadBoard (TODOs 1 to 5).
+4.  In audio.js, write playTone and the sound manager (TODOs 6 and 7), and
+    listen.
+5.  In main.js, write showBoard (TODO 8), the table on the score panel, and
+    work through the test plan.
+6.  Fill in README.md, push the project to GitHub and turn on GitHub Pages
+    (or upload it to itch.io).
+
+WHAT TO HAND IN
+---------------
+- Your GitHub repository link and the live address of the game (GitHub
+  Pages, itch.io or Vercel). Put the live address at the top of README.md as
+  well.
+- Make your GitHub repository public and turn on GitHub Pages, then open
+  both links in a private (incognito) window before you submit. If either
+  shows "404", the reviewer cannot open it either.
+
+QUICK CHECK BEFORE YOU SUBMIT
+-----------------------------
+[ ] node check.mjs passes all 26 checks.
+[ ] Jumps, coins, hurts, the flag and game over each make a sound, and the
+    sound can be turned off.
+[ ] The 5 best scores, with names, stay after a reload and survive broken
+    saved data.
+[ ] README.md has the live address, a screenshot and what you learned.
+
+TRUSTED PLACES TO LOOK THINGS UP
+--------------------------------
+- MDN: Using the Web Audio API
+    https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Using_Web_Audio_API
+    Contexts, nodes and connections: the ideas behind playTone.
+- MDN: OscillatorNode
+    https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode
+    The node that makes a tone: its type, its frequency, start() and stop().
+- MDN: AudioParam.exponentialRampToValueAtTime()
+    https://developer.mozilla.org/en-US/docs/Web/API/AudioParam/exponentialRampToValueAtTime
+    Smooth slides of pitch and volume, and why the target of the slide
+    cannot be 0.
+- MDN: Autoplay guide for media and Web Audio APIs
+    https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Autoplay
+    Why browsers allow sound only after the player presses a key or clicks.
+- MDN: Window.localStorage
+    https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage
+    Keeping text in the browser between visits: setItem, getItem and
+    removeItem.
+- MDN: JSON.parse()
+    https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse
+    Turning saved text back into objects, and the SyntaxError it throws on
+    broken text.
+- MDN: Array.prototype.sort()
+    https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/sort
+    Sorting with a compare function, and why equal items keep their order.
+- MDN: Unicode character class escape
+    https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Unicode_character_class_escape
+    Matching the letters of every language in a regular expression, with the
+    u flag.
+- MDN: Node.textContent
+    https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent
+    Putting text on the page safely, and why innerHTML is risky with text
+    from files or users.
+- MDN: the dialog element
+    https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog
+    showModal(), closing with a form, the ::backdrop and keyboard focus
+    inside a window.
+- GitHub Docs: Configuring a publishing source
+    https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
+    Deploy from a branch: the main branch and the root folder, as the guide
+    shows.
+- itch.io: Uploading HTML5 games
+    https://itch.io/docs/creators/html5
+    Another place to publish a browser game: a zip of the folder with
+    index.html in it.
+
+PLEASE NOTE
+-----------
+- The starter needs Node.js 20 or newer for its small web server and its
+  checks; the game itself runs in any modern browser. There are no npm
+  packages to install.
+- This task has no data file: the level and the sounds are written in the
+  code, and the scores are made by playing.
+
+----------------------------------------------------------------------------
+Workora made these files for internship practice. The people, patients,
+companies and events in them are made up. You may keep your finished work in
+your portfolio.

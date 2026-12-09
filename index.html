@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Coin Run: a platformer with sound and best scores</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <h1>Coin <span>Run</span></h1>
+      <dl class="hud">
+        <div><dt>Score</dt><dd id="score">0</dd></div>
+        <div><dt>Coins</dt><dd id="coins">0 / 0</dd></div>
+        <div class="hearts"><dt>Hearts</dt><dd id="hearts" aria-label="Hearts left">3</dd></div>
+        <div><dt>Time</dt><dd id="time">0.0</dd></div>
+      </dl>
+    </header>
+
+    <div class="stage">
+      <canvas id="view" aria-label="The level: the player, ground, platforms, coins, spikes, pits and the flag"></canvas>
+      <div id="overlay" class="overlay">
+        <p id="overlay-text">Loading</p>
+      </div>
+    </div>
+
+    <div class="touch" aria-label="Run and jump">
+      <button type="button" data-action="left" aria-label="Run left">&#9664;</button>
+      <button type="button" data-action="right" aria-label="Run right">&#9654;</button>
+      <button type="button" data-action="jump" class="jump">Jump</button>
+    </div>
+
+    <div class="controls">
+      <p class="keys">Arrow keys or A and D run. Space, W or Up jumps: hold it to jump higher.<br>
+        P: pause. R: restart. M: sound on or off. L: best scores.</p>
+      <div class="buttons">
+        <button id="sound" type="button" aria-pressed="true">Sound on</button>
+        <button id="scores" type="button">Best scores</button>
+        <button id="restart" type="button">Restart</button>
+      </div>
+    </div>
+  </main>
+
+  <dialog id="panel" class="panel" aria-labelledby="panel-title">
+    <h2 id="panel-title">Best scores</h2>
+    <p id="panel-text" class="result"></p>
+    <form id="name-form" class="name-form" hidden>
+      <label for="name">Your name for the table</label>
+      <div class="name-row">
+        <input id="name" name="name" maxlength="24" autocomplete="nickname" spellcheck="false">
+        <button type="submit">Save</button>
+      </div>
+    </form>
+    <table class="board">
+      <thead>
+        <tr><th scope="col">#</th><th scope="col">Name</th><th scope="col">Score</th><th scope="col">Coins</th><th scope="col">Time</th></tr>
+      </thead>
+      <tbody id="board-rows"></tbody>
+    </table>
+    <p id="panel-note" class="panel-note"></p>
+    <div class="panel-actions">
+      <button id="again" type="button" class="primary">Play again</button>
+      <button id="close" type="button">Close</button>
+    </div>
+  </dialog>
+
+  <p id="todo-note" class="todo-note" hidden></p>
+</body>
+</html>

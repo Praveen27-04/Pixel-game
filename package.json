@@ -1,0 +1,11 @@
+{
+  "name": "coin-run",
+  "version": "1.0.0",
+  "description": "Leap Lab grows into a finished game: coins to collect, spikes and three hearts, sounds made with the Web Audio API, and a table of the 5 best scores kept in the browser.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "check": "node check.mjs"
+  }
+}

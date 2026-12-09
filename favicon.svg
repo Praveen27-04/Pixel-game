@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <clipPath id="tile"><rect width="64" height="64" rx="14"/></clipPath>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="#8fd0fb"/>
+    <rect y="48" width="64" height="16" fill="#9a6a45"/>
+    <rect y="48" width="64" height="7" fill="#62c466"/>
+    <ellipse cx="32" cy="26" rx="17" ry="18" fill="#d99a12"/>
+    <ellipse cx="32" cy="26" rx="13.5" ry="14.5" fill="#ffd23f"/>
+    <rect x="25" y="17" width="4" height="18" rx="2" fill="#fff6cc"/>
+  </g>
+</svg>
